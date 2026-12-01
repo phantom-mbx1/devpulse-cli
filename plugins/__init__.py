@@ -12,6 +12,7 @@ from __future__ import annotations
 __all__ = [
     "env_guard",
     "git_health",
+    "json_lint",
     "net_diag",
     "port_audit",
     "sys_pulse",
