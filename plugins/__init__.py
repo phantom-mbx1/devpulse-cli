@@ -13,6 +13,7 @@ __all__ = [
     "cache_audit",
     "env_guard",
     "git_health",
+    "json_lint",
     "net_diag",
     "port_audit",
     "sys_pulse",
