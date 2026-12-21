@@ -16,5 +16,6 @@ __all__ = [
     "json_lint",
     "net_diag",
     "port_audit",
+    "ssl_chain_audit",
     "sys_pulse",
 ]
